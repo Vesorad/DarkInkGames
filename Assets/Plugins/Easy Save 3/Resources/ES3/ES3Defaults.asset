@@ -37,8 +37,6 @@ MonoBehaviour:
     assemblyNames:
     - Assembly-CSharp
     - Assembly-CSharp-firstpass
-    - Obious.Soap.Example
-    - Obvious.Soap
     - Reflex
     - spine-csharp
     - spine-unity
